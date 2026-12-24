@@ -34,6 +34,33 @@ python3 -m unittest discover -s tests -v
 
 Requiere Python 3.9 o más nuevo, sin bibliotecas extra.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y el ejemplo en Python corre sin gastar IA. Para usar el método en tu proyecto, necesitas tener acceso a Claude Code o a Codex. El kit no cobra por uso, pero cada prueba y corrección gasta el límite de tu plan. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** El agente prueba lo que hizo, muestra el recibo, corrige hasta la nota 10 y propone reglas. Un segundo modelo puede ser el juez. Todo eso gasta el límite del plan.
+- **⚙️ Programa, sin IA:** El ejemplo del registro corre en la computadora solo con Python: hace la prueba, pone la nota y exige la regla. Las pruebas y las reglas de tu proyecto también corren sin IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a que tu agente de programación solo diga “listo” después de mostrar prueba, y a que gastes menos tiempo revisando lo que hizo. Para eso, recibes lo siguiente:
+
+**Las piezas de la escalera**
+
+- **[Bloque de instrucciones para el agente (en portugués)](kit/AGENTS-escada.md)**: le dice al agente que pruebe, pase la nota y respete las reglas antes de escribir “listo”.
+- **[Habilidad “probar antes de decir listo” (en portugués)](kit/degrau1-prova/SKILL.md)**: guía al agente para repetir el error, corregirlo, revisar de nuevo y entregar un recibo de lo que vio.
+- **[Mapa de pantallas (en portugués)](kit/degrau1-prova/mapa-de-telas.md)**: muestra dónde está cada función de la app, cómo llegar y cómo saber que salió bien. Es una plantilla para completar.
+- **[Guía de la evaluación con nota (en portugués)](kit/degrau2-nota/avaliacao.md)**: enseña a armar de 8 a 15 casos de prueba y trae el pedido para que el agente corrija hasta sacar 10.
+- **[Prompt del juez (en portugués)](kit/degrau2-nota/juiz.md)**: le pide a otro modelo de IA una nota de 0 a 10, con diez criterios y el motivo de cada punto perdido.
+- **[Guía “el error se vuelve regla” (en portugués)](kit/degrau3-regra/erros-viram-regra.md)**: explica cómo cambiar un error repetido por una regla automática y trae el pedido listo para el agente.
+- **[Registro de errores](kit/degrau3-regra/registro-de-erros.csv)**: guarda cada error, dónde apareció, cuántas veces y la regla creada. Es una hoja de cálculo con una fila de ejemplo.
+
+**Lo que viene incluido**
+
+- **[Ejemplo de los tres peldaños](exemplo/escada.py)**: prueba un registro de usuarios en Python y muestra el recibo, la nota de 0 a 10 y si la regla se cumplió.
+- **[Dos registros para comparar](exemplo)**: muestran el antes y el después: uno acepta un correo inválido y repetido, el otro rechaza los dos.
+- **[Pruebas automáticas](tests/test_escada.py)**: revisan si el registro con error reprueba, si el corregido pasa con nota 10 y si los archivos del kit existen.
+
 ## Créditos
 
 El método es de **Lauren Tan** (@poteto), ingeniera de software en SpaceXAI (equipo de Grok Bot), antes en Cursor.

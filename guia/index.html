@@ -105,7 +105,7 @@
   .fontes li span{color:var(--mut);font-size:.92rem}
   .fontes a{overflow-wrap:anywhere}
   .fala{border-left:3px solid var(--amb);padding:4px 0 4px 16px;margin:0 0 22px;max-width:70ch}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -146,7 +146,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em resumo</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Quando a IA diz “pronto” sem ter testado, quem confere é você, e isso come a tarde. A <strong>escada da confiança</strong> é um método em três degraus para o seu agente de programação (Claude Code ou Codex) só entregar com prova: ele usa o que fez como um usuário e mostra um recibo, passa numa avaliação com nota 10 de 10 e transforma cada erro repetido numa regra que o computador cobra sozinho. É para quem já usa agentes de IA no código e quer conferir menos. O kit traz textos prontos para colar no seu projeto e um exemplo que roda só com Python.</p>
   <figure class="grade"><img src="assets/banner-grade.jpg" alt="Escada da confiança — o agente prova o que fez, recibo do que viu, nota de 0 a 10, juiz de outro modelo, o erro vira regra, exemplo que roda em Python" loading="lazy"></figure>
 </div></section>
@@ -205,6 +205,55 @@
     <li><b>Perfil dela no X</b><span>@poteto</span><br><a href="https://x.com/poteto" target="_blank" rel="noopener">x.com/poteto</a></li>
   </ul>
   <p class="mut" style="margin-top:18px">O nome “escada da confiança”, o exemplo do cadastro, os modelos e a nota do juiz são do INEMA, adaptados em português para Claude Code e Codex.</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são gratuitos, e o exemplo em Python roda sem gastar IA. Para usar o método no seu projeto, você precisa ter acesso ao Claude Code ou ao Codex. O kit não cobra por uso, mas cada teste e correção gasta o limite do seu plano. Confira o preço no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O agente testa o que fez, mostra o recibo, corrige até a nota 10 e propõe regras. Um segundo modelo pode ser o juiz. Tudo isso gasta o limite do plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>O exemplo do cadastro roda no computador só com Python: faz a prova, dá a nota e cobra a regra. Os testes e as regras do seu projeto também rodam sem IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Copiar os textos do kit para o seu projeto e ajustar os comandos</td><td data-l="Quem faz">🙋 você</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Rodar o exemplo dos três degraus (opcional)</td><td data-l="Quem faz">⚙️ programa em Python</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Completar o mapa de telas do seu app</td><td data-l="Quem faz">🧠 seu agente, com a sua revisão</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Testar como usuário, corrigir e entregar o recibo</td><td data-l="Quem faz">🧠 seu agente</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Rodar a avaliação e corrigir até a nota 10, com parada em 5 voltas</td><td data-l="Quem faz">🧠 seu agente</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Pedir a nota do juiz quando a resposta é texto ou julgamento</td><td data-l="Quem faz">🧠 outro agente, com outro modelo</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Transformar o erro repetido em regra com teste</td><td data-l="Quem faz">🧠 seu agente</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+</table></div>
+<p class="cu-n">O que mais gasta são as voltas até a nota 10 e o juiz; o kit não fixa modelo, então abra o juiz em uma sessão com um modelo diferente do que fez o trabalho.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para o seu agente de programação só dizer “pronto” depois de mostrar prova, e para você gastar menos tempo conferindo o que ele fez. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis: os textos você adapta e cola no seu projeto para a sua IA seguir; só o exemplo e os testes pedem Python 3.9 ou mais novo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças da escada</h3>
+<ul class="lista sim">
+<li><div><strong>Bloco de instruções para o agente</strong><span>diz ao agente para provar, passar na nota e respeitar as regras antes de escrever “pronto”.</span></div></li>
+<li><div><strong>Habilidade “provar antes de dizer pronto”</strong><span>guia o agente a repetir o erro, corrigir, conferir de novo e entregar um recibo do que viu.</span></div></li>
+<li><div><strong>Mapa de telas</strong><span>mostra onde fica cada função do app, como chegar e como saber que deu certo. É um modelo para completar.</span></div></li>
+<li><div><strong>Guia da avaliação com nota</strong><span>ensina a montar de 8 a 15 casos de teste e traz o pedido para o agente corrigir até tirar 10.</span></div></li>
+<li><div><strong>Prompt do juiz</strong><span>pede a outro modelo de IA uma nota de 0 a 10, com dez critérios e o motivo de cada ponto perdido.</span></div></li>
+<li><div><strong>Guia “o erro vira regra”</strong><span>explica como trocar um erro repetido por uma regra automática e traz o pedido pronto para o agente.</span></div></li>
+<li><div><strong>Registro de erros</strong><span>guarda cada erro, onde apareceu, quantas vezes e a regra criada. É uma planilha com uma linha de exemplo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Exemplo dos três degraus</strong><span>testa um cadastro de usuários em Python e mostra o recibo, a nota de 0 a 10 e se a regra foi cumprida.</span></div></li>
+<li><div><strong>Dois cadastros para comparar</strong><span>mostram o antes e o depois: um aceita e-mail inválido e repetido, o outro recusa os dois.</span></div></li>
+<li><div><strong>Testes automáticos</strong><span>conferem se o cadastro com erro reprova, se o corrigido passa com nota 10 e se os arquivos do kit existem.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

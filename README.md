@@ -34,6 +34,33 @@ python3 -m unittest discover -s tests -v
 
 Requer Python 3.9 ou mais novo, sem bibliotecas extras.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o exemplo em Python roda sem gastar IA. Para usar o método no seu projeto, você precisa ter acesso ao Claude Code ou ao Codex. O kit não cobra por uso, mas cada teste e correção gasta o limite do seu plano. Confira o preço no site oficial.
+
+- **🧠 IA:** O agente testa o que fez, mostra o recibo, corrige até a nota 10 e propõe regras. Um segundo modelo pode ser o juiz. Tudo isso gasta o limite do plano.
+- **⚙️ Programa, sem IA:** O exemplo do cadastro roda no computador só com Python: faz a prova, dá a nota e cobra a regra. Os testes e as regras do seu projeto também rodam sem IA.
+
+## O que vem no kit
+
+Este kit serve para o seu agente de programação só dizer “pronto” depois de mostrar prova, e para você gastar menos tempo conferindo o que ele fez. Para isso, você recebe:
+
+**As peças da escada**
+
+- **[Bloco de instruções para o agente](kit/AGENTS-escada.md)**: diz ao agente para provar, passar na nota e respeitar as regras antes de escrever “pronto”.
+- **[Habilidade “provar antes de dizer pronto”](kit/degrau1-prova/SKILL.md)**: guia o agente a repetir o erro, corrigir, conferir de novo e entregar um recibo do que viu.
+- **[Mapa de telas](kit/degrau1-prova/mapa-de-telas.md)**: mostra onde fica cada função do app, como chegar e como saber que deu certo. É um modelo para completar.
+- **[Guia da avaliação com nota](kit/degrau2-nota/avaliacao.md)**: ensina a montar de 8 a 15 casos de teste e traz o pedido para o agente corrigir até tirar 10.
+- **[Prompt do juiz](kit/degrau2-nota/juiz.md)**: pede a outro modelo de IA uma nota de 0 a 10, com dez critérios e o motivo de cada ponto perdido.
+- **[Guia “o erro vira regra”](kit/degrau3-regra/erros-viram-regra.md)**: explica como trocar um erro repetido por uma regra automática e traz o pedido pronto para o agente.
+- **[Registro de erros](kit/degrau3-regra/registro-de-erros.csv)**: guarda cada erro, onde apareceu, quantas vezes e a regra criada. É uma planilha com uma linha de exemplo.
+
+**O que vem junto**
+
+- **[Exemplo dos três degraus](exemplo/escada.py)**: testa um cadastro de usuários em Python e mostra o recibo, a nota de 0 a 10 e se a regra foi cumprida.
+- **[Dois cadastros para comparar](exemplo)**: mostram o antes e o depois: um aceita e-mail inválido e repetido, o outro recusa os dois.
+- **[Testes automáticos](tests/test_escada.py)**: conferem se o cadastro com erro reprova, se o corrigido passa com nota 10 e se os arquivos do kit existem.
+
 ## Créditos
 
 O método é da **Lauren Tan** (@poteto), engenheira de software na SpaceXAI (time do Grok Bot), antes no Cursor.

@@ -105,7 +105,7 @@
   .fontes li span{color:var(--mut);font-size:.92rem}
   .fontes a{overflow-wrap:anywhere}
   .fala{border-left:3px solid var(--amb);padding:4px 0 4px 16px;margin:0 0 22px;max-width:70ch}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -146,7 +146,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">In short</span>
+  <span class="kicker chip">What this kit is for</span>
   <p>When the AI says “done” without testing, you are the one who checks, and that eats the afternoon. The <strong>trust ladder</strong> is a three-step method so your coding agent (Claude Code or Codex) only delivers with proof: it uses what it built the way a user would and shows a receipt, it passes an evaluation with a score of 10 out of 10, and it turns each repeated mistake into a rule the computer enforces on its own. It is for people who already use AI agents on code and want to check less. The kit has ready-to-paste texts for your project and an example that runs with plain Python.</p>
   <figure class="grade"><img src="../assets/banner-grade-en.jpg" alt="Trust ladder — the agent proves what it did, a receipt of what it saw, a score from 0 to 10, a judge from another model, the mistake becomes a rule, an example that runs in Python" loading="lazy"></figure>
 </div></section>
@@ -205,6 +205,55 @@
     <li><b>Her profile on X</b><span>@poteto</span><br><a href="https://x.com/poteto" target="_blank" rel="noopener">x.com/poteto</a></li>
   </ul>
   <p class="mut" style="margin-top:18px">The name “escada da confiança”, the sign-up example, the templates and the judge's score are by INEMA, adapted in Portuguese for Claude Code and Codex.</p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free, and the Python example runs without spending any AI. To use the method in your project, you need access to Claude Code or Codex. The kit does not charge for use, but each test and fix uses up your plan's limit. Check the price on the official website.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>The agent tests what it built, shows the receipt, fixes until it gets a score of 10, and proposes rules. A second model can be the judge. All of this uses up your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The sign-up example runs on your computer with plain Python: it does the proof, gives the score, and enforces the rule. Your project's tests and rules also run without AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Copy the kit's texts into your project and adjust the commands</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Run the three-step example (optional)</td><td data-l="Who does it">⚙️ Python program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Complete your app's screen map</td><td data-l="Who does it">🧠 your agent, with your review</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Test as a user, fix, and deliver the receipt</td><td data-l="Who does it">🧠 your agent</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Run the evaluation and fix until the score is 10, stopping at 5 rounds</td><td data-l="Who does it">🧠 your agent</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Ask for the judge's score when the answer is text or a judgment call</td><td data-l="Who does it">🧠 another agent, with another model</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Turn the repeated mistake into a rule with a test</td><td data-l="Who does it">🧠 your agent</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+</table></div>
+<p class="cu-n">What uses the most are the rounds up to a score of 10 and the judge; the kit does not lock in a model, so open the judge in a session with a different model from the one that did the work.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you make sure your coding agent only says “done” after showing proof, so you spend less time checking what it did. You get everything in the list below. The kit is free: you adapt the texts and paste them into your project for your AI to follow; only the example and the tests require Python 3.9 or newer.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The pieces of the ladder</h3>
+<ul class="lista sim">
+<li><div><strong>Instruction block for the agent (in Portuguese)</strong><span>tells the agent to prove its work, pass the evaluation, and follow the rules before writing “done”.</span></div></li>
+<li><div><strong>“Prove before saying done” skill (in Portuguese)</strong><span>guides the agent to reproduce the mistake, fix it, check again, and deliver a receipt of what it saw.</span></div></li>
+<li><div><strong>Screen map (in Portuguese)</strong><span>shows where each feature of the app lives, how to get there, and how to know it worked. It is a template for you to fill in.</span></div></li>
+<li><div><strong>Scored evaluation guide (in Portuguese)</strong><span>teaches you how to build 8 to 15 test cases and includes the request for the agent to keep fixing until it scores 10.</span></div></li>
+<li><div><strong>Judge prompt (in Portuguese)</strong><span>asks another AI model for a score from 0 to 10, with ten criteria and the reason for each point lost.</span></div></li>
+<li><div><strong>“The mistake becomes a rule” guide (in Portuguese)</strong><span>explains how to turn a repeated mistake into an automatic rule and includes the ready-made request for the agent.</span></div></li>
+<li><div><strong>Mistake log</strong><span>keeps each mistake, where it showed up, how many times, and the rule created. It is a spreadsheet with one example row.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Example of the three steps</strong><span>tests a user sign-up in Python and shows the receipt, the score from 0 to 10, and whether the rule was followed.</span></div></li>
+<li><div><strong>Two sign-ups to compare</strong><span>show the before and after: one accepts invalid and duplicate emails, the other rejects both.</span></div></li>
+<li><div><strong>Automated tests</strong><span>check that the broken sign-up fails, that the fixed one passes with a score of 10, and that the kit's files exist.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">
